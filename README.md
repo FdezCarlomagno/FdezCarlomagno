@@ -1,6 +1,6 @@
 # Valentín F. Carlomagno
 
-**UI Engineer at [diagnoVET](https://diagnovet.ai)** · Tandil, Argentina
+**UI/UX Engineer at [diagnoVET](https://diagnovet.ai)** · Tandil, Argentina
 
 I build product interfaces for complex workflows in React and TypeScript, and the Python backend behind them when the feature needs it. Right now: AI-assisted imaging analysis and reporting for veterinarians.
 
