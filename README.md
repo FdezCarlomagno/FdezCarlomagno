@@ -7,6 +7,8 @@ I build product interfaces for complex workflows in React and TypeScript, and th
 ## Selected projects
 | Project | What it is | Stack |
 |---|---|---|
+| [Analía Carlomagno](https://anicarlomagno.vercel.app) | Landing page and gallery for a visual artist | React |
+| [Zumba MEU](https://github.com/FdezCarlomagno/Zumba-MEU) | Fitness studio site with its own [events API](https://github.com/FdezCarlomagno/Zumba-meu-events-microservice) (JWT, Zod) | Next.js, Node.js, PostgreSQL |
 | [Scooter-sharing microservices](https://github.com/FdezCarlomagno/tpe-microservicios) | Microservices platform behind an API gateway | Java, Spring Boot, Docker |
 | [Markdown Note Manager](https://github.com/FdezCarlomagno/Markdown-note-manager) | Notes with auth, email verification and PDF/HTML export | TypeScript, React, Node.js |
 | [Country Explorer](https://countries-explorer-eta-six.vercel.app) | Country data with favorites and interactive charts | Angular |
