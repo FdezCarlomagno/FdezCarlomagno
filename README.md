@@ -16,6 +16,7 @@ I build product interfaces for complex workflows in React and TypeScript, and th
 
 ## Stack
 **Daily:** TypeScript · React · Tailwind CSS · Python · FastAPI · Firebase · GitHub Actions
+
 **Also used:** Next.js · Node.js · Express · Java · Spring Boot · Angular · Kotlin · PostgreSQL · MySQL · Figma
 
 ## Contact
