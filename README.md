@@ -7,6 +7,7 @@ I build product interfaces for complex workflows in React and TypeScript, and th
 ## Selected projects
 | Project | What it is | Stack |
 |---|---|---|
+| [Yendo!](https://yendotandil.vercel.app) | Landing page for a travel agency, with a 3D globe hero and a quote wizard | Astro, GSAP, Three.js |
 | [Analía Carlomagno](https://anicarlomagno.vercel.app) | Landing page and gallery for a visual artist | React |
 | [Zumba MEU](https://github.com/FdezCarlomagno/Zumba-MEU) | Fitness studio site with its own [events API](https://github.com/FdezCarlomagno/Zumba-meu-events-microservice) (JWT, Zod) | Next.js, Node.js, PostgreSQL |
 | [Scooter-sharing microservices](https://github.com/FdezCarlomagno/tpe-microservicios) | Microservices platform behind an API gateway | Java, Spring Boot, Docker |
